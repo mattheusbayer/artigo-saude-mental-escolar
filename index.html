@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programação e robótica na escola e saúde mental dos estudantes — Matheus Bayer</title>
+<meta name="description" content="Artigo científico de Matheus Bayer da Silva Olszewski sobre robótica, programação e saúde mental de estudantes do Ensino Médio. Site acessível com narração, alto contraste e ajuste de fonte.">
+<style>
+:root{--bg:#0b1220;--card:#131c2e;--text:#e8eef7;--muted:#a9b8cc;--accent:#38bdf8;--accent2:#a78bfa;--fs:19px;--lh:1.75}
+*{box-sizing:border-box}
+body{margin:0;font-family:Verdana,Geneva,system-ui,sans-serif;background:linear-gradient(160deg,#0b1220,#14213d 55%,#1d3557);color:var(--text);font-size:var(--fs);line-height:var(--lh)}
+body.contrast{--bg:#000;--card:#000;--text:#ffff00;--muted:#fff;--accent:#00ffff;--accent2:#ff00ff;background:#000}
+body.light{--bg:#f7fafc;--card:#fff;--text:#14213d;--muted:#43536b;background:#eef4fb}
+a{color:var(--accent)}
+:focus-visible{outline:4px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#000;color:#fff;padding:10px;z-index:99}
+header{text-align:center;padding:44px 20px 10px}
+.avatar{width:150px;height:150px;border-radius:50%;object-fit:cover;border:5px solid var(--accent);box-shadow:0 0 0 6px rgba(56,189,248,.25),0 18px 40px rgba(0,0,0,.45)}
+h1{font-size:1.9em;line-height:1.3;max-width:900px;margin:22px auto 10px}
+.author{font-size:1.15em;font-weight:bold}
+.role{color:var(--muted)}
+.badges span{display:inline-block;margin:6px 4px;padding:6px 14px;border:2px solid var(--accent);border-radius:999px;font-size:.8em}
+.toolbar{position:sticky;top:0;z-index:50;background:var(--card);border-bottom:3px solid var(--accent);padding:12px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.toolbar button,.listen,.cta{font-size:1em;padding:12px 18px;border-radius:12px;border:2px solid var(--accent);background:transparent;color:var(--text);cursor:pointer;font-weight:bold}
+.toolbar button:hover,.listen:hover{background:var(--accent);color:#04121f}
+main{max-width:880px;margin:0 auto;padding:20px}
+section{background:var(--card);border-radius:18px;padding:26px;margin:22px 0;box-shadow:0 12px 32px rgba(0,0,0,.3)}
+h2{color:var(--accent);line-height:1.35}
+.listen{margin-bottom:8px}
+.cta{display:inline-block;text-decoration:none;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#04121f;border:none;margin:8px 6px}
+footer{text-align:center;color:var(--muted);padding:34px 20px}
+#status{text-align:center;font-weight:bold;min-height:1.6em;padding:6px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo do artigo</a>
+<div class="toolbar" role="region" aria-label="Ferramentas de acessibilidade">
+<button id="playAll">▶ Ouvir o artigo</button>
+<button id="pauseBtn">⏸ Pausar</button>
+<button id="stopBtn">⏹ Parar</button>
+<button id="fontUp" aria-label="Aumentar a fonte">A+</button>
+<button id="fontDown" aria-label="Diminuir a fonte">A−</button>
+<button id="contrastBtn">◐ Alto contraste</button>
+<button id="lightBtn">☀ Tema claro</button>
+</div>
+<div id="status" role="status" aria-live="polite"></div>
+<header>
+<img class="avatar" src="foto-matheus.jpg" alt="Foto profissional de Matheus Bayer da Silva Olszewski">
+<h1>Programação e robótica na escola e saúde mental dos estudantes</h1>
+<p class="author">Matheus Bayer da Silva Olszewski</p>
+<p class="role">Professor de robótica, inteligência artificial, programação e tecnologia · Ibaiti, Paraná, Brasil</p>
+<div class="badges" aria-label="Áreas do autor"><span>🤖 Robótica educacional</span><span>🐍 Python</span><span>🧠 Saúde mental escolar</span><span>♿ Acessibilidade</span></div>
+<p>
+<a class="cta" href="artigo.pdf" download>⬇ Baixar o artigo em PDF</a>
+<a class="cta" href="https://github.com/mattheusbayer" target="_blank" rel="noopener">GitHub do autor</a>
+<a class="cta" href="https://www.linkedin.com/in/matheus-bayer-da-silva-olszewski-915447232/" target="_blank" rel="noopener">LinkedIn</a>
+</p>
+</header>
+<main id="conteudo">
+
+<section id="sec0" aria-labelledby="h0">
+<h2 id="h0">Resumo</h2>
+<button class="listen" data-sec="0" aria-label="Ouvir a seção Resumo">🔊 Ouvir esta seção</button>
+<p>A saúde mental de estudantes do Ensino Médio tornou-se tema central de preocupação de escolas, famílias e profissionais de saúde, em um contexto marcado por pressão por desempenho, uso intenso de telas e incertezas em relação ao futuro. Este artigo apresenta um relato de experiência de um professor de robótica, inteligência artificial, programação e tecnologia em turmas de Ensino Médio no interior do Paraná, discutindo de que forma aulas práticas de tecnologia podem contribuir para o bem-estar dos alunos. A partir da prática docente com Python, criptografia e robótica com Arduino, observa-se que a aprendizagem ativa, a criação de projetos concretos, o trabalho em equipe e o senso de competência gerado ao ver um projeto funcionar favorecem o engajamento e criam um ambiente de aula mais acolhedor. O texto relaciona essa experiência com discussões sobre saúde mental escolar, aprendizagem baseada em projetos e cultura maker, apontando também limites e cuidados: a aula de tecnologia não substitui o acompanhamento psicológico nem as políticas de cuidado da escola. Conclui-se que robótica e programação, ensinadas de forma prática, simples e reprodutível pelos alunos, podem ser aliadas da escola na promoção de bem-estar, pertencimento e confiança dos estudantes.</p>
+<p>Palavras-chave: saúde mental escolar; robótica educacional; programação; Ensino Médio; bem-estar; aprendizagem baseada em projetos.</p>
+</section>
+<section id="sec1" aria-labelledby="h1">
+<h2 id="h1">Abstract</h2>
+<button class="listen" data-sec="1" aria-label="Ouvir a seção Abstract">🔊 Ouvir esta seção</button>
+<p>The mental health of high school students has become a central concern for schools, families and health professionals, in a context marked by performance pressure, intense screen use and uncertainty about the future. This article presents an experience report by a robotics, artificial intelligence, programming and technology teacher working with high school classes in the countryside of Paraná, Brazil, discussing how practical technology classes can contribute to students&#x27; well-being. Based on teaching practice with Python, cryptography and Arduino robotics, it is observed that active learning, the creation of concrete projects, teamwork and the sense of competence generated by seeing a project work foster engagement and create a more welcoming classroom environment. The text relates this experience to discussions on school mental health, project-based learning and maker culture, also pointing out limits and care: technology classes do not replace psychological support or school care policies. It is concluded that robotics and programming, taught in a practical, simple and reproducible way, can be allies of the school in promoting students&#x27; well-being, belonging and confidence.</p>
+<p>Keywords: school mental health; educational robotics; programming; high school; well-being; project-based learning.</p>
+</section>
+<section id="sec2" aria-labelledby="h2">
+<h2 id="h2">1. Introdução</h2>
+<button class="listen" data-sec="2" aria-label="Ouvir a seção 1. Introdução">🔊 Ouvir esta seção</button>
+<p>Falar de saúde mental na escola deixou de ser tema secundário. Estudantes do Ensino Médio vivem uma fase de intensas mudanças pessoais, pressão por resultados, decisões sobre o futuro profissional e exposição constante às redes sociais. Nesse cenário, ansiedade, desmotivação e sensação de não pertencimento aparecem com frequência no cotidiano escolar, e o professor, mesmo não sendo profissional de saúde, convive diariamente com esses sinais em sala de aula.</p>
+<p>Ao mesmo tempo, a tecnologia costuma ser apontada apenas como parte do problema, associada ao excesso de telas e à dispersão dos alunos. Este artigo parte de uma pergunta diferente: e quando a tecnologia entra na escola como ferramenta de criação, e não apenas de consumo? A experiência relatada aqui é a de aulas de robótica, programação e tecnologia com turmas de Ensino Médio, nas quais os estudantes constroem projetos, escrevem código e veem o resultado do próprio trabalho funcionando.</p>
+<p>O objetivo é discutir, a partir dessa prática, como aulas práticas de robótica e programação podem contribuir para o bem-estar e a saúde mental dos estudantes, sem exagerar o papel do professor e sem substituir o cuidado profissional em saúde mental. Trata-se de um relato de experiência, gênero que valoriza o conhecimento produzido na prática docente e permite que outros professores reconheçam, adaptem e testem os caminhos aqui descritos.</p>
+</section>
+<section id="sec3" aria-labelledby="h3">
+<h2 id="h3">2. Saúde mental, escola e aprendizagem ativa</h2>
+<button class="listen" data-sec="3" aria-label="Ouvir a seção 2. Saúde mental, escola e aprendizagem ativa">🔊 Ouvir esta seção</button>
+<p>A escola é um dos principais espaços de convivência de adolescentes e, por isso, um lugar estratégico para a promoção de saúde mental. Promover saúde mental na escola não significa transformar professores em terapeutas, mas construir ambientes de aprendizagem seguros, acolhedores e significativos, nos quais o aluno se sinta capaz, pertencente e respeitado. Sentimento de competência, vínculos positivos com colegas e professores e participação ativa nas atividades são fatores protetivos reconhecidos na literatura sobre bem-estar escolar.</p>
+<p>É nesse ponto que a aprendizagem baseada em projetos e a cultura maker se aproximam do tema. Quando o aluno constrói algo concreto, resolve problemas reais em etapas compreensíveis e apresenta o resultado, ele experimenta uma forma de sucesso que nem sempre aparece nas avaliações tradicionais. Para estudantes que se consideram &quot;ruins em matemática&quot; ou &quot;sem jeito para tecnologia&quot;, ver um circuito acender, um robô se mover ou um programa funcionar pode mudar a relação com a própria capacidade de aprender.</p>
+<p>A robótica educacional e o ensino de programação reúnem características favoráveis a esse processo: são atividades práticas, colaborativas, com retorno imediato e espaço para erro e tentativa. O erro, nesse contexto, deixa de ser apenas falha punida e passa a ser parte natural do caminho, o que também ensina tolerância à frustração e persistência, habilidades importantes para a vida escolar e pessoal.</p>
+</section>
+<section id="sec4" aria-labelledby="h4">
+<h2 id="h4">3. Relato de experiência</h2>
+<button class="listen" data-sec="4" aria-label="Ouvir a seção 3. Relato de experiência">🔊 Ouvir esta seção</button>
+<p>### 3.1 Contexto</p>
+<p>O autor é professor de robótica, inteligência artificial, programação e tecnologia, com formação em Análise e Desenvolvimento de Sistemas, pós-graduação em análise de projetos e gerência de sistemas e licenciatura em Computação em andamento. Atua com turmas do Ensino Médio em Ibaiti, no interior do Paraná, ministrando conteúdos como programação em Python, criptografia e robótica com Arduino e sensores, incluindo projetos como estações de monitoramento ambiental.</p>
+<p>A proposta das aulas segue um princípio simples: explicação direta, teoria alternada com prática e atividades passo a passo que os alunos conseguem reproduzir. Em robótica, por exemplo, a montagem é ensinada de forma descomplicada, alimentando primeiro a protoboard e ligando os componentes de maneira organizada, para que nenhum aluno fique para trás por não entender a ligação inicial. Em programação, os conceitos são apresentados com exemplos curtos e aplicação imediata, como a construção de cifras e códigos em Python.</p>
+<p>### 3.2 O que se observa em sala</p>
+<p>Três aspectos se destacam na observação cotidiana das aulas. O primeiro é o engajamento durante a prática. Alunos que demonstram dispersão em aulas expositivas costumam se envolver quando precisam montar, testar e corrigir um projeto. A atenção se volta para a tarefa concreta, e a conversa entre colegas passa a girar em torno de soluções, e não apenas de distrações.</p>
+<p>O segundo aspecto é o senso de competência. Quando um LED acende pela primeira vez, um sensor responde ou um código roda sem erro, a reação dos alunos costuma ser de orgulho visível. Esse momento, repetido ao longo do ano em projetos cada vez mais completos, constrói uma narrativa diferente sobre si mesmo: &quot;eu consigo fazer tecnologia&quot;. Para adolescentes em fase de escolha profissional, essa confiança tem valor que ultrapassa a disciplina.</p>
+<p>O terceiro aspecto é a colaboração. Os projetos são frequentemente realizados em duplas ou equipes, nas quais os alunos dividem tarefas, explicam uns aos outros e celebram juntos o resultado. Essa convivência produtiva fortalece vínculos e reduz o isolamento dentro da sala, criando um clima de aula mais leve e respeitoso.</p>
+<p>Também se observa uma mudança na relação com a tecnologia. Em vez de apenas consumir conteúdo no celular, o aluno passa a entender como as coisas funcionam por dentro: como um sensor lê o ambiente, como um programa toma decisões, como dados podem ser coletados e interpretados. Essa compreensão tende a gerar uso mais consciente e crítico das ferramentas digitais.</p>
+<p>### 3.3 Cuidados e limites</p>
+<p>É importante registrar os limites dessa experiência. Nem todo aluno se engaja da mesma forma, e dificuldades de aprendizagem, falta de estrutura e turmas numerosas são desafios reais. Além disso, sinais de sofrimento psíquico, como tristeza persistente, isolamento intenso ou queda brusca de rendimento, não devem ser tratados apenas com &quot;aula motivadora&quot;: exigem escuta, comunicação com a equipe escolar e encaminhamento para profissionais de saúde quando necessário.</p>
+<p>O papel do professor, nesse campo, é o de promover um ambiente saudável, perceber sinais, acolher e encaminhar, nunca o de diagnosticar ou tratar. A contribuição das aulas de robótica e programação está no campo da promoção de bem-estar e da prevenção, dentro de uma rede maior de cuidado que envolve família, escola e serviços de saúde.</p>
+</section>
+<section id="sec5" aria-labelledby="h5">
+<h2 id="h5">4. Discussão</h2>
+<button class="listen" data-sec="5" aria-label="Ouvir a seção 4. Discussão">🔊 Ouvir esta seção</button>
+<p>O relato dialoga com a literatura que associa aprendizagem ativa, senso de competência e pertencimento à promoção de saúde mental no ambiente escolar. Projetos concretos e reprodutíveis reduzem a sensação de incapacidade, frequentemente associada à desmotivação, e oferecem experiências de sucesso acessíveis a diferentes perfis de alunos. O trabalho colaborativo, por sua vez, fortalece vínculos, fator protetivo importante na adolescência.</p>
+<p>Outro ponto relevante é a ressignificação da tecnologia. Em um debate público frequentemente centrado nos riscos das telas, a robótica e a programação mostram um caminho complementar: formar estudantes criadores, capazes de usar a tecnologia com propósito. Essa mudança de posição, de consumidor passivo a autor de projetos, também pode repercutir positivamente na autoestima e na relação com os estudos.</p>
+<p>Como limitação, este trabalho é um relato de experiência de um único professor, sem instrumentos validados de avaliação de saúde mental e sem grupo de comparação. Suas conclusões, portanto, são reflexivas e propositivas, não clínicas. Estudos futuros podem investigar o tema com questionários validados, autorização institucional e acompanhamento de profissionais de saúde, bem como comparar diferentes formatos de aula de tecnologia.</p>
+</section>
+<section id="sec6" aria-labelledby="h6">
+<h2 id="h6">5. Conclusões</h2>
+<button class="listen" data-sec="6" aria-label="Ouvir a seção 5. Conclusões">🔊 Ouvir esta seção</button>
+<p>Aulas práticas de robótica e programação podem contribuir para a saúde mental e o bem-estar de estudantes do Ensino Médio ao promover engajamento, colaboração, senso de competência e uso criativo da tecnologia. A experiência relatada sugere que o modo de ensinar importa tanto quanto o conteúdo: explicações simples, prática alternada com teoria e projetos que os alunos conseguem concluir fazem diferença no clima da sala e na confiança dos estudantes.</p>
+<p>Essa contribuição, contudo, é complementar. Ela não substitui psicólogos, políticas escolares de cuidado nem o papel da família. O professor de tecnologia pode ser um aliado na promoção de ambientes escolares mais saudáveis, desde que reconheça seus limites e atue em rede.</p>
+<p>Para escolas e professores interessados, recomenda-se começar com projetos simples e de baixo custo, garantir que todos os alunos consigam acompanhar as etapas, valorizar publicamente as conquistas das turmas e manter atenção permanente aos sinais de sofrimento, com encaminhamento responsável. Assim, a tecnologia deixa de ser apenas tela e passa a ser ponte: entre o aluno e o conhecimento, entre colegas e, muitas vezes, entre o estudante e a confiança em si mesmo.</p>
+</section>
+<section id="sec7" aria-labelledby="h7">
+<h2 id="h7">Referências</h2>
+<button class="listen" data-sec="7" aria-label="Ouvir a seção Referências">🔊 Ouvir esta seção</button>
+<p>ORGANIZAÇÃO MUNDIAL DA SAÚDE. Saúde mental de adolescentes. Genebra: OMS.</p>
+<p>BRASIL. Ministério da Saúde; Ministério da Educação. Saúde mental na escola: orientações para a comunidade escolar. Brasília: MS/MEC.</p>
+<p>PAPERT, S. A máquina das crianças: repensando a escola na era da informática. Porto Alegre: Artes Médicas, 1994.</p>
+<p>RESNICK, M. Jardim de infância para a vida toda: por uma aprendizagem criativa, mão na massa e relevante para todos. Porto Alegre: Penso, 2020.</p>
+<p>ARDUINO. Arduino Documentation. Disponível em: https://www.arduino.cc. Acesso em: 19 dez. 2026.</p>
+<p>PYTHON SOFTWARE FOUNDATION. Python Documentation. Disponível em: https://docs.python.org. Acesso em: 19 dez. 2026.</p>
+</section>
+<section aria-labelledby="hcitar">
+<h2 id="hcitar">Como citar</h2>
+<p>OLSZEWSKI, Matheus Bayer da Silva. Programação e robótica na escola e saúde mental dos estudantes: relato de experiência de um professor do Ensino Médio. Ibaiti, PR, 2026. Preprint.</p>
+<p>Contato: <a href="mailto:matheusbayer04@gmail.com">matheusbayer04@gmail.com</a> · WhatsApp: (43) 99824-5660</p>
+</section>
+</main>
+<footer>Site acessível: narração por voz, ajuste de fonte, alto contraste e navegação por teclado. © 2026 Matheus Bayer da Silva Olszewski.</footer>
+<script>
+const status=document.getElementById('status');
+let queue=[],speaking=false;
+function speakText(text,label){
+  speechSynthesis.cancel();
+  const clean=text.replace(/\s+/g,' ').trim();
+  const parts=clean.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[clean];
+  queue=parts; speaking=true;
+  status.textContent='🔊 Narrando: '+label;
+  nextPart();
+}
+function nextPart(){
+  if(!queue.length){speaking=false;status.textContent='✅ Narração concluída.';return;}
+  const u=new SpeechSynthesisUtterance(queue.shift());
+  u.lang='pt-BR'; u.rate=0.98;
+  const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().startsWith('pt'));
+  if(v)u.voice=v;
+  u.onend=nextPart; u.onerror=nextPart;
+  speechSynthesis.speak(u);
+}
+document.getElementById('playAll').onclick=()=>{
+  if(speechSynthesis.paused){speechSynthesis.resume();status.textContent='▶ Narração retomada.';return;}
+  speakText(document.querySelector('h1').innerText+'. '+document.getElementById('conteudo').innerText,'artigo completo');
+};
+document.getElementById('pauseBtn').onclick=()=>{speechSynthesis.pause();status.textContent='⏸ Narração pausada.';};
+document.getElementById('stopBtn').onclick=()=>{queue=[];speechSynthesis.cancel();status.textContent='⏹ Narração parada.';};
+document.querySelectorAll('.listen').forEach(b=>b.onclick=()=>{
+  const sec=b.closest('section');
+  speakText(sec.innerText.replace('🔊 Ouvir esta seção',''),sec.querySelector('h2').innerText);
+});
+let fs=19;
+document.getElementById('fontUp').onclick=()=>{fs=Math.min(30,fs+2);document.documentElement.style.setProperty('--fs',fs+'px');status.textContent='Fonte aumentada.';};
+document.getElementById('fontDown').onclick=()=>{fs=Math.max(15,fs-2);document.documentElement.style.setProperty('--fs',fs+'px');status.textContent='Fonte diminuída.';};
+document.getElementById('contrastBtn').onclick=()=>{document.body.classList.toggle('contrast');document.body.classList.remove('light');status.textContent='Alto contraste alternado.';};
+document.getElementById('lightBtn').onclick=()=>{document.body.classList.toggle('light');document.body.classList.remove('contrast');status.textContent='Tema claro alternado.';};
+if('speechSynthesis' in window)speechSynthesis.getVoices();
+</script>
+</body>
+</html>
