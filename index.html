@@ -180,12 +180,11 @@ function nextPart(){
   u.onend=nextPart; u.onerror=nextPart;
   speechSynthesis.speak(u);
 }
-document.getElementById('playAll').onclick=()=>{
-  if(speechSynthesis.paused){speechSynthesis.resume();status.textContent='▶ Narração retomada.';return;}
-  speakText(document.querySelector('h1').innerText+'. '+document.getElementById('conteudo').innerText,'artigo completo');
-};
-document.getElementById('pauseBtn').onclick=()=>{speechSynthesis.pause();status.textContent='⏸ Narração pausada.';};
-document.getElementById('stopBtn').onclick=()=>{queue=[];speechSynthesis.cancel();status.textContent='⏹ Narração parada.';};
+const audio=new Audio('narracao.mp3');audio.preload='none';
+document.getElementById('playAll').onclick=()=>{speechSynthesis.cancel();audio.play();status.textContent='🔊 Narrando o artigo completo em voz masculina.';};
+document.getElementById('pauseBtn').onclick=()=>{audio.pause();speechSynthesis.pause();status.textContent='⏸ Narração pausada.';};
+document.getElementById('stopBtn').onclick=()=>{audio.pause();audio.currentTime=0;queue=[];speechSynthesis.cancel();status.textContent='⏹ Narração parada.';};
+audio.onended=()=>{status.textContent='✅ Narração concluída.';};
 document.querySelectorAll('.listen').forEach(b=>b.onclick=()=>{
   const sec=b.closest('section');
   speakText(sec.innerText.replace('🔊 Ouvir esta seção',''),sec.querySelector('h2').innerText);
