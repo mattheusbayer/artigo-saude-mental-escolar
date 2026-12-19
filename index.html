@@ -173,8 +173,10 @@ function nextPart(){
   if(!queue.length){speaking=false;status.textContent='✅ Narração concluída.';return;}
   const u=new SpeechSynthesisUtterance(queue.shift());
   u.lang='pt-BR'; u.rate=0.98;
-  const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().startsWith('pt'));
-  if(v)u.voice=v;
+  const voices=speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().startsWith('pt'));
+  const maleNames=['daniel','ricardo','felipe','antonio','antônio','joao','joão','paulo','carlos','fernando','male','masculin'];
+  const v=voices.find(v=>maleNames.some(n=>v.name.toLowerCase().includes(n)))||voices[0];
+  if(v)u.voice=v; u.pitch=0.85;
   u.onend=nextPart; u.onerror=nextPart;
   speechSynthesis.speak(u);
 }
